@@ -1,0 +1,1224 @@
+# Copyright (C) 2026 Yoshiro Moriyama (Takumi Web Services)
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-26T17:04:37+00:00\n"
+"Project-Id-Version: Takumi Advisor 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/takumi-advisor\n"
+"X-Domain: takumi-advisor\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: takumi-advisor.php:3
+#: includes/class-tkadvisor-admin.php:38
+#: includes/class-tkadvisor-admin.php:39
+#: includes/class-tkadvisor-admin.php:123
+msgid "Takumi Advisor"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: takumi-advisor.php:4
+msgid "https://github.com/moriyama-dev/takumi-advisor"
+msgstr ""
+
+#. Description of the plugin
+#: takumi-advisor.php:5
+msgid "Looks at your site and tells you, in plain words, what would make it better and what you would gain. Every suggestion can be done for free, and many take one click that you can undo."
+msgstr ""
+
+#. Author of the plugin
+#: takumi-advisor.php:9
+msgid "Yoshiro Moriyama (Takumi Web Services)"
+msgstr ""
+
+#. Author URI of the plugin
+#: takumi-advisor.php:10
+msgid "https://takumi.ca"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:48
+msgid "See the advice"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:72
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:139
+msgid "What would make your site better?"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:140
+msgid "I look at your site and tell you what is worth doing, how to do it, and what you gain. Everything I suggest can be done without paying."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:142
+msgid "Looking changes nothing on your site."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:143
+msgid "Nothing about your site is sent to anyone."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:144
+msgid "Whatever a button here changes, you can undo."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:146
+msgid "Look at my site"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-tkadvisor-admin.php:162
+#, php-format
+msgid "Last look: %s"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:166
+msgid "Check again"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:170
+msgid "I could not open your home page the way a visitor does. The site may be closed to visitors, or the server may not be able to reach itself. Advice about speed, search results and contact details is left out."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:174
+msgid "Worth doing next"
+msgid_plural "Worth doing next, in this order"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-admin.php:179
+msgid "Nothing to do right now"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:180
+msgid "I have no further suggestions. Come back in a month or two, or after you change something bigger."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:184
+msgid "When you have more time"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:221
+msgid "Free, needs an account"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:221
+msgid "Free"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:224
+msgid "On your site"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:225
+msgid "What you gain"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:227
+msgid "Good to know"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:227
+msgid "How"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:250
+msgid "Set aside"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:270
+msgid "The heaviest ones"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:270
+msgid "The newest ones"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:270
+msgid "Look at them"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:281
+msgid "Free plugin"
+msgid_plural "Free plugins to choose from"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-admin.php:292
+msgid "Already on your site, but switched off: activate it under Plugins."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:295
+msgid "Needs a free account."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:298
+msgid "Made by the author of Takumi Advisor."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:302
+msgid "Some of these also sell a paid version. You do not need it for this."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:316
+msgid "What you have achieved"
+msgstr ""
+
+#. translators: 1: finding before, 2: finding now. Example: "Before: 12 heavy pictures. Now: 0 heavy pictures."
+#: includes/class-tkadvisor-admin.php:328
+#, php-format
+msgid "Before: %1$s. Now: %2$s."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:336
+msgid "Undo"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:351
+msgid "Things worth doing"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:352
+msgid "Seconds until your home page answers"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:353
+msgid "Updates waiting"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:354
+msgid "Pictures without a description"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:355
+msgid "Pictures larger than 1 MB"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:358
+msgid "Then and now"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:360
+msgid "First look"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:361
+msgid "Last look"
+msgstr ""
+
+#. translators: %s: number of suggestions
+#: includes/class-tkadvisor-admin.php:382
+#, php-format
+msgid "%s suggestion set aside"
+msgid_plural "%s suggestions set aside"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-admin.php:387
+msgid "Bring back"
+msgstr ""
+
+#. translators: %s: number of things
+#: includes/class-tkadvisor-admin.php:400
+#, php-format
+msgid "%s thing is already fine"
+msgid_plural "%s things are already fine"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-admin.php:411
+msgid "I have looked at your site."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:412
+msgid "Done. You can undo it under \"What you have achieved\"."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:413
+msgid "Undone. Everything is as it was before."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:414
+msgid "Set aside. You find it further down if you change your mind."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:415
+msgid "The suggestion is back on the list."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:416
+msgid "That did not work."
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:432
+#: includes/class-tkadvisor-admin.php:495
+msgid "Report a problem"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:438
+msgid "Looking at your site…"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:469
+msgid "What happened?"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:469
+msgid "What did you expect?"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:470
+msgid "What would you like Takumi Advisor to do?"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:470
+msgid "Why would it help?"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:482
+msgid "Environment"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:486
+msgid "Language"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:487
+msgid "Time"
+msgstr ""
+
+#: includes/class-tkadvisor-admin.php:496
+msgid "Send a request"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:58
+msgid "Keep your site safe"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:59
+msgid "Get found"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:60
+msgid "Be faster"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:61
+msgid "Make a good impression"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:62
+msgid "Save yourself work"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:72
+msgid "One click"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:73
+msgid "A few minutes"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:74
+msgid "Ask your web host"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:137
+msgid "Let Google show your site"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:138
+msgid "Your site is asking search engines to stay away. This setting is meant for sites that are still being built, and it is easily forgotten."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:139
+msgid "Your site can appear in search results. It usually takes a few days to a few weeks."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:140
+msgid "Let search engines in"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:141
+msgid "If your site is not ready for visitors yet, leave this as it is and choose \"Set aside\"."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:142
+msgid "Open the reading settings"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:143
+msgid "Search engines are allowed in"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:149
+msgid "Give your pages readable addresses"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:150
+msgid "Your pages have addresses like ?p=123."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:151
+msgid "Addresses like /our-services/ tell people and search engines what a page is about before they open it. Old links keep working."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:152
+msgid "Use readable addresses"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:153
+msgid "The button tests the new addresses first. If your server does not support them, everything is put back."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:154
+msgid "Open the permalink settings"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:155
+msgid "Page addresses are readable"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:161
+msgid "Your home page has no description for search results and no picture for social media."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:163
+msgid "Your home page has no description for search results."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:165
+msgid "Your home page has no picture for social media."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:168
+msgid "Choose what people see when your site is shared"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:170
+msgid "Google often shows your own words under the link instead of a random piece of the page, and a link shared on Facebook or LINE comes with a picture. Both get more clicks."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:172
+msgid "Install one of the free plugins below. One is enough: two of them get in each other's way."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:173
+msgid "In its settings, write one or two sentences that describe your site, and choose a picture for sharing."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:175
+msgid "Your home page has a description and a picture for sharing"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:181
+msgid "Find out what people search for before they reach you"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:182
+msgid "I could not see a connection to Google Search Console. Some ways of connecting cannot be seen from here, so if you already use it, choose \"Set aside\"."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:183
+msgid "You see the exact words people typed into Google, how often your site was shown, and which pages Google cannot open."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:185
+msgid "Google Search Console is free. You need a Google account."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:186
+msgid "The plugin below connects your site for you, or you can add your site at search.google.com/search-console."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:187
+msgid "The first numbers appear after a few days."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:189
+msgid "Your site is connected to Google Search Console"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:195
+msgid "Say in one line what your site is about"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:196
+msgid "Your site has no tagline."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:196
+msgid "Your tagline is still \"Just another WordPress site\"."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:197
+msgid "Many themes show the tagline next to your site's name, and browsers and search engines show it in the title of your home page."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:198
+msgid "Write what you offer and for whom, for example \"Handmade bread in Kingston since 1998\"."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:199
+msgid "Write a tagline"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:200
+msgid "Your site has a tagline"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:210
+msgid "Get the padlock: move your site to https"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:211
+msgid "Your site's address starts with http://, so browsers mark it as \"Not secure\"."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:212
+msgid "The warning goes away, and passwords and messages sent through your site can no longer be read on the way."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:214
+msgid "Ask your web host: \"Please switch on a free SSL certificate for my site.\" Most hosts include one at no cost."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:215
+msgid "When it is ready, open Tools > Site Health. WordPress shows a button that moves your site to https."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:217
+msgid "Open Site Health"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:218
+msgid "Your site uses https"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:224
+msgid "Make it easy to contact you"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:225
+msgid "I found no contact link, e-mail address or phone number on your home page."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:226
+msgid "Visitors who are ready to ask or buy do not have to search for a way to reach you."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:228
+msgid "Create a page called \"Contact\". An e-mail address or phone number is enough; a form is optional."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:229
+msgid "Add the page to your menu so that it can be reached from everywhere."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:231
+msgid "Create a page"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:232
+msgid "Visitors can find out how to contact you"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:240
+msgid "Describe your pictures in words"
+msgstr ""
+
+#. translators: 1: pictures without a description, 2: all pictures
+#: includes/class-tkadvisor-advice.php:242
+#, php-format
+msgid "%1$s of your %2$s pictures has no description."
+msgid_plural "%1$s of your %2$s pictures have no description."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:243
+msgid "People who cannot see the pictures hear the description instead, and Google Images can show your pictures to people searching for them."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:245
+msgid "Open a picture and fill in \"Alternative Text\" with what it shows, for example \"Fresh loaves on a wooden table\"."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:246
+msgid "Pictures that are already in a page keep their old text: add it there too, in the block's settings."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:247
+msgid "Pictures that are only decoration can stay without one."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:249
+msgid "Open the media library"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:250
+msgid "Your pictures have descriptions"
+msgstr ""
+
+#. translators: %s: number of pictures
+#: includes/class-tkadvisor-advice.php:252
+#, php-format
+msgid "%s picture without a description"
+msgid_plural "%s pictures without a description"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:258
+msgid "Remove the sample pages"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:259
+msgid "The \"Hello world!\" post or the \"Sample Page\" that comes with every new WordPress site is still public."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:260
+msgid "Visitors no longer come across pages that make the site look unfinished."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:261
+msgid "Move them to the trash"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:262
+msgid "No sample pages are left"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:269
+msgid "Publish a privacy policy"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:270
+msgid "WordPress has prepared a privacy policy page for you, but it has not been published."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:270
+msgid "Your site has no privacy policy page."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:271
+msgid "Visitors see what happens to their data. Many countries require such a page as soon as you use a contact form, comments or visitor statistics."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:272
+msgid "WordPress has a template with questions to answer. Adapt it to what your site really does."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:274
+msgid "Open the draft"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:275
+msgid "Create the page"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:276
+msgid "Your site has a privacy policy"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:282
+msgid "Add your logo to the browser tab"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:283
+msgid "Your site has no icon of its own."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:284
+msgid "People find your site again among many open tabs, bookmarks and search results."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:285
+msgid "Under \"Site Icon\", choose a square picture of at least 512 by 512 pixels."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:286
+msgid "Choose an icon"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:287
+msgid "Your site has its own icon"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:294
+msgid "Show that somebody is home"
+msgstr ""
+
+#. translators: %s: number of months
+#: includes/class-tkadvisor-advice.php:296
+#, php-format
+msgid "Nothing on your site has changed for %s month."
+msgid_plural "Nothing on your site has changed for %s months."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:297
+msgid "Visitors can tell that you are still in business."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:298
+msgid "It does not have to be a new article. Check your opening hours, prices and contact details, or add a recent photo."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:299
+msgid "Look through your pages"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:300
+msgid "Your site has been updated recently"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:311
+msgid "Stop building every page from scratch"
+msgstr ""
+
+#. translators: %s: number of seconds, such as 1.25
+#: includes/class-tkadvisor-advice.php:313
+#, php-format
+msgid "Your server needed %s seconds to answer with your home page. It builds the page anew for every visitor."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:314
+msgid "A cache keeps a finished copy of each page and hands it out at once. Pages appear sooner, and many visitors at the same time are no problem."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:316
+msgid "Ask your web host whether it already offers caching for WordPress. If it does, switch that on instead."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:317
+msgid "Otherwise install one of the free plugins below. Only one: two caches get in each other's way."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:318
+msgid "Come back and press \"Check again\" to see the difference."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:320
+msgid "Your home page answers quickly"
+msgstr ""
+
+#. translators: %s: number of seconds, such as 1.25
+#: includes/class-tkadvisor-advice.php:322
+#, php-format
+msgid "%s seconds until the home page answers"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:329
+msgid "Make heavy pictures lighter"
+msgstr ""
+
+#. translators: 1: number of pictures, 2: file size such as 4 MB
+#: includes/class-tkadvisor-advice.php:331
+#, php-format
+msgid "%1$s picture is larger than 1 MB. The largest is %2$s."
+msgid_plural "%1$s pictures are larger than 1 MB. The largest is %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:332
+msgid "Pages with these pictures open faster, above all on phones, and use less of your visitors' data."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:333
+msgid "Make a backup first, because the picture files are replaced. Then install one of the free plugins below."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:334
+msgid "Your pictures are not too heavy"
+msgstr ""
+
+#. translators: %s: number of pictures
+#: includes/class-tkadvisor-advice.php:336
+#, php-format
+msgid "%s heavy picture"
+msgid_plural "%s heavy pictures"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:343
+msgid "Ask your host for a newer PHP"
+msgstr ""
+
+#. translators: %s: version number such as 7.4
+#: includes/class-tkadvisor-advice.php:345
+#, php-format
+msgid "WordPress runs on PHP, and your server uses version %s, which no longer gets security fixes."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:346
+msgid "Known security holes are closed, and newer versions usually run WordPress faster. Hosts usually change the version at no cost."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:348
+msgid "Update WordPress, your plugins and your theme first, and make a backup."
+msgstr ""
+
+#. translators: %s: version number such as 8.2
+#: includes/class-tkadvisor-advice.php:350
+#, php-format
+msgid "Many hosts have a \"PHP version\" setting in their control panel. Choose %s or newer, or ask the host to do it."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:351
+msgid "Open your site and click through a few pages. If something is broken, go back to the old version and ask the maker of the plugin or theme."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:353
+msgid "Your server uses a supported PHP version"
+msgstr ""
+
+#. translators: %s: version number such as 7.4
+#: includes/class-tkadvisor-advice.php:355
+#, php-format
+msgid "PHP %s"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:365
+msgid "Make sure you can get your site back"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:366
+msgid "I found no backup plugin on your site."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:367
+msgid "If an update breaks something, a page is deleted by mistake or the site is hacked, you can go back to how it was yesterday."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:369
+msgid "Your web host may already make backups. Ask how often, how long they are kept, and whether you can restore one yourself. If you are happy with the answer, choose \"Set aside\"."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:370
+msgid "Otherwise install one of the free plugins below and make a first backup today."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:371
+msgid "Keep a copy somewhere other than your web server, for example on your computer."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:373
+msgid "A backup plugin is active"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:380
+msgid "Install the updates that are waiting"
+msgstr ""
+
+#. translators: %s: number of updates
+#: includes/class-tkadvisor-advice.php:382
+#, php-format
+msgid "%s update is waiting."
+msgid_plural "%s updates are waiting."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:383
+msgid "Updates close security holes, and once an update is out, attackers know about the hole too."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:384
+msgid "Make a backup, then install the updates and look at your site."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:385
+msgid "Open the updates"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:386
+msgid "Everything is up to date"
+msgstr ""
+
+#. translators: %s: number of updates
+#: includes/class-tkadvisor-advice.php:388
+#, php-format
+msgid "%s update waiting"
+msgid_plural "%s updates waiting"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:394
+msgid "Hide your site's error messages from strangers"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:396
+msgid "Anyone can open the file in which WordPress writes down errors."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:397
+msgid "WordPress is set to print error messages on your public pages."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:398
+msgid "Error messages can tell an attacker which plugins you use and where files are on the server. Visitors should not see them either."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:400
+msgid "Somebody switched this on to look for a problem. Ask whoever built your site whether it is still needed."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:401
+msgid "If not, ask them or your web host: \"Please set WP_DEBUG to false in wp-config.php and delete wp-content/debug.log.\""
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:403
+msgid "Error messages are not public"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:411
+msgid "Give new accounts fewer rights"
+msgstr ""
+
+#. translators: %s: name of a user role, such as Author
+#: includes/class-tkadvisor-advice.php:413
+#, php-format
+msgid "Anyone can create an account on your site, and new accounts get the role \"%s\", which can write on your site."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:414
+msgid "Strangers who sign up can read and comment, but cannot write posts or change anything. Existing accounts stay as they are."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:415
+msgid "Make new accounts subscribers"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:416
+#: includes/class-tkadvisor-advice.php:526
+msgid "Open the general settings"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:417
+msgid "Strangers cannot sign up as writers"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:424
+msgid "Let your plugins update themselves"
+msgstr ""
+
+#. translators: 1: plugins that do not update themselves, 2: all plugins
+#: includes/class-tkadvisor-advice.php:426
+#, php-format
+msgid "%1$s of your %2$s plugins waits for you to update it by hand."
+msgid_plural "%1$s of your %2$s plugins wait for you to update them by hand."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:427
+msgid "Security holes are usually closed within a day, even when you are busy or on holiday. WordPress sends you an e-mail about what it updated."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:428
+msgid "Switch on automatic updates"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:429
+msgid "Set up backups first, in case an update does not get along with your site."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:430
+msgid "Choose plugin by plugin"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:431
+msgid "Your plugins update themselves"
+msgstr ""
+
+#. translators: %s: number of plugins
+#: includes/class-tkadvisor-advice.php:433
+#, php-format
+msgid "%s plugin updated by hand"
+msgid_plural "%s plugins updated by hand"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:439
+msgid "Protect your login with your phone"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:440
+msgid "Whoever knows or guesses your password can log in. I found no plugin that asks for a second proof."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:441
+msgid "A stolen password alone is no longer enough to take over your site."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:443
+msgid "Install one of the free plugins below and connect a free authenticator app on your phone."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:444
+msgid "Save the backup codes it gives you. You need them if you lose your phone."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:446
+msgid "A plugin that can protect your login is active"
+msgstr ""
+
+#. translators: %s: list of plugin names
+#: includes/class-tkadvisor-advice.php:457
+#, php-format
+msgid "Plugins that are switched off: %s."
+msgstr ""
+
+#. translators: %s: list of theme names
+#: includes/class-tkadvisor-advice.php:461
+#, php-format
+msgid "Themes you do not use: %s."
+msgstr ""
+
+#. translators: %s: list of plugin names
+#: includes/class-tkadvisor-advice.php:467
+#, php-format
+msgid "Keep this for now, because another suggestion on this page can use it: %s."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:469
+msgid "Delete only what you are sure you do not need: a deleted plugin can take its settings with it."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:470
+msgid "To delete a theme, open Appearance > Themes, click the theme and choose \"Delete\" at the bottom right."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:472
+msgid "Delete what you do not use"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:474
+msgid "Plugins and themes can be attacked even while they are switched off. Without them there is less to update and less to worry about."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:477
+msgid "Show the unused plugins"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:478
+msgid "Show the themes"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:479
+msgid "No unused plugins or themes"
+msgstr ""
+
+#. translators: %s: number of plugins and themes
+#: includes/class-tkadvisor-advice.php:481
+#, php-format
+msgid "%s unused plugin or theme"
+msgid_plural "%s unused plugins and themes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:488
+msgid "Hand out fewer master keys"
+msgstr ""
+
+#. translators: %s: number of people
+#: includes/class-tkadvisor-advice.php:490
+#, php-format
+msgid "%s account is an administrator."
+msgid_plural "%s accounts are administrators."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:491
+msgid "An administrator can delete the whole site. The fewer there are, the fewer passwords can be stolen."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:492
+msgid "For people who only write, the role \"Editor\" is enough. Remove accounts nobody uses, and let WordPress hand their posts to somebody else."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:493
+msgid "Show the administrators"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:494
+msgid "Only a few people are administrators"
+msgstr ""
+
+#. translators: %s: number of administrators
+#: includes/class-tkadvisor-advice.php:496
+#, php-format
+msgid "%s administrator"
+msgid_plural "%s administrators"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:508
+msgid "Get rid of spam comments"
+msgstr ""
+
+#. translators: %s: number of comments
+#: includes/class-tkadvisor-advice.php:510
+#, php-format
+msgid "%s comment is spam or waiting for you to look at it."
+msgid_plural "%s comments are spam or waiting for you to look at them."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of days
+#: includes/class-tkadvisor-advice.php:512
+#, php-format
+msgid "A lot of spam goes to old posts. If comments close by themselves after %s day, it has nowhere to go."
+msgid_plural "A lot of spam goes to old posts. If comments close by themselves after %s days, it has nowhere to go."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-tkadvisor-advice.php:513
+msgid "Close comments on old posts"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:514
+msgid "If people still talk under your older posts, use one of the free plugins below instead."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:515
+msgid "Look at the comments"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:516
+msgid "Spam comments are under control"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:522
+msgid "Set your site's clock"
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:523
+msgid "Your site uses world time (UTC), not the time where you are."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:524
+msgid "Posts you schedule for 9 o'clock appear at 9 o'clock, and dates on your site are right."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:525
+msgid "Under \"Timezone\", choose the city closest to you."
+msgstr ""
+
+#: includes/class-tkadvisor-advice.php:527
+msgid "Your site knows your time zone"
+msgstr ""
+
+#: includes/class-tkadvisor-fixes.php:25
+#: includes/class-tkadvisor-fixes.php:35
+msgid "There is no button for this."
+msgstr ""
+
+#: includes/class-tkadvisor-fixes.php:39
+msgid "This was changed again after you pressed the button, so it was left as it is now."
+msgstr ""
+
+#: includes/class-tkadvisor-fixes.php:112
+msgid "There is no published post or page to test the new addresses with. Nothing was changed."
+msgstr ""
+
+#: includes/class-tkadvisor-fixes.php:115
+msgid "Your site could not open its own pages, so the new addresses could not be tested. Nothing was changed."
+msgstr ""
+
+#: includes/class-tkadvisor-fixes.php:121
+msgid "Pages did not open at their new addresses, so the old ones were put back. Your host can tell you how to switch on \"pretty permalinks\" for WordPress."
+msgstr ""
+
+#: includes/class-tkadvisor-fixes.php:158
+msgid "The sample content could not be moved to the trash."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:35
+msgid "The most widely used one. Can copy backups to your own Google Drive or Dropbox."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:36
+msgid "Backs up on a schedule."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:37
+msgid "Backs up and restores from one screen."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:40
+msgid "Small and simple. Each person switches it on in their own profile."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:41
+msgid "Guides you through the setup step by step."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:44
+msgid "Light, with few settings. Write the description of your home page yourself."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:45
+msgid "Works without setup: it uses your tagline as the description until you write one."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:46
+msgid "The most widely used one. More settings and more guidance while you write."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:49
+msgid "From the company behind WordPress.com. Switch caching on in its settings after installing."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:50
+msgid "Works as soon as it is activated."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:53
+msgid "Makes oversized pictures smaller, including the ones you already uploaded."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:54
+msgid "Compresses new and existing pictures on your own server."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:55
+msgid "From the WordPress performance team. Only affects pictures you upload from now on."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:58
+msgid "The most widely used free form plugin."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:59
+msgid "Build the form by dragging fields into place."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:62
+msgid "No account needed, and comments are not sent to another company unless you allow it."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:63
+msgid "Also protects the login and contact forms."
+msgstr ""
+
+#: includes/class-tkadvisor-options.php:66
+msgid "Connects your site to Search Console and shows the numbers in your dashboard."
+msgstr ""
+
+#: includes/class-tkadvisor-report.php:182
+msgid "There is nothing to undo."
+msgstr ""
+
+#: takumi-advisor.php:44
+msgid "Takumi Advisor does not support multisite networks yet."
+msgstr ""
+
+#: takumi-advisor.php:45
+msgid "Plugin activation failed"
+msgstr ""
